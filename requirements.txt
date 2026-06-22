@@ -1,0 +1,12 @@
+beautifulsoup4
+pandas
+selenium
+webdriver-manager
+python-dotenv
+Sastrawi
+matplotlib
+wordcloud
+transformers
+torch
+requests
+lxml
